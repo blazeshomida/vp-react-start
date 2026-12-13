@@ -56,7 +56,7 @@ function RootErrorComponent({ error }: ErrorComponentProps) {
   return (
     <main>
       <h1>Something went wrong</h1>
-      <p>{error.message}</p>
+      <p>{error instanceof Error ? error.message : "An unexpected error occurred."}</p>
     </main>
   );
 }
