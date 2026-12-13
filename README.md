@@ -31,7 +31,7 @@ When using this template for a real project:
 - [React Compiler](https://react.dev/learn/react-compiler/installation)
 - [Tailwind CSS v4](https://tailwindcss.com/docs/installation/using-vite)
 - [Base UI](https://base-ui.com)
-- [Tabler Icons](https://tabler.io/icons)
+- [Lucide](https://lucide.dev)
 - [TypeScript](https://www.typescriptlang.org)
 - [Vite+](https://viteplus.dev/guide/)
 - [Vitest](https://vitest.dev/guide/)
@@ -202,28 +202,24 @@ Relevant docs:
 
 `components.json` is configured for shadcn-style component generation.
 
-The template uses:
+The starter ships with the case-sensitive shadcn preset `bIkeymI` already applied using `shadcn@4.24.1`. No preset setup command is needed when creating a project from this template.
 
-- TypeScript and TSX components
-- Tailwind CSS through `src/styles.css`
-- `#/*` path aliases
-- `cn()` from `src/lib/utils.ts`
-- Tabler Icons as the icon library
-- Base UI as the installed primitive dependency
+The CLI's decoded preset and generated output use:
 
-The [Handbook tooling standard](https://github.com/blazeshomida/handbook/blob/main/standards/tooling.md) defines `bIkeymI` as the default shadcn preset. The starter currently contains component-generation settings but not the full generated theme. Before building styled application screens, apply the preset from the project root:
+- Base UI with the `base-vega` style
+- Neutral base, theme, and chart colors with generated light and dark CSS tokens
+- Lucide icons and Inter Variable, with headings inheriting the sans font
+- Default radius (`0.625rem`), subtle menu accents, and translucent menus
 
-```sh
-pnpm dlx shadcn@latest apply --preset bIkeymI
-```
+The exact preset takes precedence over the Luma/zinc/Tabler prose defaults in the [Handbook tooling standard](https://github.com/blazeshomida/handbook/blob/main/standards/tooling.md). Existing RTL support, `#/*` aliases, TanStack Start setup, and the local `cn()` helper are preserved. The generated Button is available at `#/components/ui/button`; the placeholder route intentionally remains plain. Toggle the `.dark` class on the document element to use the dark theme.
 
-Review the generated configuration, CSS, dependencies, and lockfile. Preserve the existing TanStack Start setup and `#/*` aliases. Run `vpr fmt` and `vpr ready` and verify a rendered component before accepting the changes. If a project intentionally uses another preset, document the deviation.
+To generate additional components, run `pnpm dlx shadcn@4.24.1 add <component>` and review the output. Keep imports pointed at `#/lib/utils` rather than replacing the local helper with an extra `cn` package. Run `vpr fmt` and `vpr ready` after changes.
 
 Relevant docs:
 
 - [shadcn: components.json](https://ui.shadcn.com/docs/components-json)
 - [Base UI](https://base-ui.com)
-- [Tabler Icons](https://tabler.io/icons)
+- [Lucide](https://lucide.dev)
 
 ## Metadata
 
