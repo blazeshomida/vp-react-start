@@ -8,9 +8,10 @@
 
 ## Verification
 
-<!-- Include the smallest reliable checks you ran. -->
+<!-- Record exact revision, commands, results and missing evidence. Include rendered output and representative navigation for runtime/UI changes. -->
 
-- [ ] `vpr ready`
+- [ ] Applicable `vpr fmt` / `vpr ready` checks and results are recorded.
+- [ ] Framework compiler exceptions, plugin ordering and generated-file ownership are preserved.
 
 ## Checklist
 
