@@ -211,7 +211,13 @@ The template uses:
 - Tabler Icons as the icon library
 - Base UI as the installed primitive dependency
 
-Replace or extend `components.json` when a project chooses a stronger component convention.
+The [Handbook tooling standard](https://github.com/blazeshomida/handbook/blob/main/standards/tooling.md) defines `bIkeymI` as the default shadcn preset. The starter currently contains component-generation settings but not the full generated theme. Before building styled application screens, apply the preset from the project root:
+
+```sh
+pnpm dlx shadcn@latest apply --preset bIkeymI
+```
+
+Review the generated configuration, CSS, dependencies, and lockfile. Preserve the existing TanStack Start setup and `#/*` aliases. Run `vpr fmt` and `vpr ready` and verify a rendered component before accepting the changes. If a project intentionally uses another preset, document the deviation.
 
 Relevant docs:
 
