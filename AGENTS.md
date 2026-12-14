@@ -16,7 +16,7 @@ Do not add auth, databases, route-loader/server-function demos, styled example p
 
 ## Shared engineering guidance
 
-Read relevant `skills/<name>/SKILL.md` files and pertinent references from [Skills at the reviewed revision](https://github.com/blazeshomida/skills/tree/1d525076719fd70bad64fe46b310c80ab00f9024/skills). ChatGPT and Friday can read these directly through GitHub; native installation is optional. Do not read the whole catalog or add installation dependencies. If unavailable, follow the local essentials and report material gaps.
+Read relevant `skills/<name>/SKILL.md` files and pertinent references from [Skills at the reviewed revision](https://github.com/blazeshomida/skills/tree/1268008a2dbf7adb23b33672825ab3c1d9b71afe/skills). ChatGPT and Friday can read these directly through GitHub; native installation is optional. Do not read the whole catalog or add installation dependencies. If unavailable, follow the local essentials and report material gaps.
 
 | Task                               | Relevant skills                                  |
 | ---------------------------------- | ------------------------------------------------ |
@@ -25,7 +25,7 @@ Read relevant `skills/<name>/SKILL.md` files and pertinent references from [Skil
 | Dependencies, setup and CI         | dependency-management, project-setup, ci-cd      |
 | Git and integration                | git-commit, git-worktree, pull-request           |
 
-This is a partial migration pending central acceptance. Applicable [pinned Handbook policy](https://github.com/blazeshomida/handbook/tree/4d7eac23e1d3c2105b55efc93b594095e7638f08) retains authority for unresolved dispositions; local contracts override general preferences. Do not adopt proposed commit-parser or release-calculation changes incidentally. Source reading is familiarization, not evidence of native activation or improved agent behavior.
+Skills is the canonical reusable reference for the [accepted reference-policy scope](https://github.com/blazeshomida/skills/blob/1268008a2dbf7adb23b33672825ab3c1d9b71afe/docs/migration/2026-12-14-authority-transition.md) approved on December 14, 2026. Read this scope at the pinned revision; local requirements, explicit exceptions, existing release engines and actual verification/authorization gates retain precedence. Do not introduce or change commit parsers, release automation or publication behavior merely to adopt reference guidance. If shared guidance is unavailable, follow the local essentials and report material gaps. Reference reading is familiarization, not proof of native activation or improved agent behavior. Keep private resources within authorized access.
 
 Use javascript, typescript and code-safety for runtime/type work; use web-ui, accessibility, visual-design and interaction-design for relevant UI work.
 
