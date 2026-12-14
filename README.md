@@ -211,7 +211,7 @@ The CLI's decoded preset and generated output use:
 - Lucide icons and Inter Variable, with headings inheriting the sans font
 - Default radius (`0.625rem`), subtle menu accents, and translucent menus
 
-The exact preset takes precedence over the Luma/zinc/Tabler prose defaults in the [Handbook tooling standard](https://github.com/blazeshomida/handbook/blob/4d7eac23e1d3c2105b55efc93b594095e7638f08/standards/tooling.md). Existing RTL support, `#/*` aliases, TanStack Start setup, and the local `cn()` helper are preserved. The generated Button is available at `#/components/ui/button`; the placeholder route intentionally remains plain. Toggle the `.dark` class on the document element to use the dark theme.
+For historical context, this exact preset superseded the Luma/zinc/Tabler prose defaults in the [legacy Handbook tooling standard](https://github.com/blazeshomida/handbook/blob/4d7eac23e1d3c2105b55efc93b594095e7638f08/standards/tooling.md). Existing RTL support, `#/*` aliases, TanStack Start setup, and the local `cn()` helper are preserved. The generated Button is available at `#/components/ui/button`; the placeholder route intentionally remains plain. Toggle the `.dark` class on the document element to use the dark theme.
 
 To generate additional components, run `pnpm dlx shadcn@4.24.1 add <component>` and review the output. Keep imports pointed at `#/lib/utils` rather than replacing the local helper with an extra `cn` package. Run `vpr fmt` and `vpr ready` after changes.
 
@@ -464,7 +464,7 @@ Relevant docs:
 
 ## Engineering guidance
 
-[AGENTS.md](AGENTS.md) identifies local requirements and relevant [pinned Skills](https://github.com/blazeshomida/skills/tree/1d525076719fd70bad64fe46b310c80ab00f9024/skills). Read pertinent source files directly; native installation is optional. The local instructions retain the pinned legacy fallback until migration acceptance. Preserve the generated preset, TanStack Start's compiler exception and deployment boundaries.
+[AGENTS.md](AGENTS.md) identifies local requirements and relevant [pinned Skills](https://github.com/blazeshomida/skills/tree/1268008a2dbf7adb23b33672825ab3c1d9b71afe/skills). Read pertinent source files directly; native installation is optional. Skills provides the approved shared reference policy; local requirements and execution gates remain authoritative. Preserve the generated preset, TanStack Start's compiler exception and deployment boundaries.
 
 ## Toolchain compatibility
 
