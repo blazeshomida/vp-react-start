@@ -16,16 +16,17 @@ Do not add auth, databases, route-loader/server-function demos, styled example p
 
 ## Shared engineering guidance
 
-Read relevant `skills/<name>/SKILL.md` files and pertinent references from [Skills at the reviewed revision](https://github.com/blazeshomida/skills/tree/1268008a2dbf7adb23b33672825ab3c1d9b71afe/skills). ChatGPT and Friday can read these directly through GitHub; native installation is optional. Do not read the whole catalog or add installation dependencies. If unavailable, follow the local essentials and report material gaps.
+Read relevant `skills/<name>/SKILL.md` files and pertinent references from [Skills at the reviewed revision](https://github.com/blazeshomida/skills/tree/fd5b3a903756d6b0b769b248ded59d2a6dff287a/skills). ChatGPT and Friday can read these directly through GitHub; native installation is optional. Do not read the whole catalog or add installation dependencies. If unavailable, follow the local essentials and report material gaps.
 
 | Task                               | Relevant skills                                  |
 | ---------------------------------- | ------------------------------------------------ |
+| Planning and decisions             | grilling, linear-planning                        |
 | Architecture, naming and contracts | software-design, code-safety, code-documentation |
 | Defects, behavior and review       | debugging, testing, refactoring, code-review     |
 | Dependencies, setup and CI         | dependency-management, project-setup, ci-cd      |
 | Git and integration                | git-commit, git-worktree, pull-request           |
 
-Skills is the canonical reusable reference for the [reference-policy scope](https://github.com/blazeshomida/skills/blob/1268008a2dbf7adb23b33672825ab3c1d9b71afe/docs/migration/2026-12-14-authority-transition.md) approved on December 14, 2026. The pinned document records the reviewed proposal; the owner subsequently approved its first sixteen dispositions. Local requirements, explicit exceptions, existing release engines and actual verification/authorization gates retain precedence. Do not introduce or change commit parsers, release automation or publication behavior merely to adopt reference guidance. If shared guidance is unavailable, follow the local essentials and report material gaps. Reference reading is familiarization, not proof of native activation or improved agent behavior. Keep private resources within authorized access.
+Skills is the canonical reusable reference for the [reference-policy scope](https://github.com/blazeshomida/skills-private/blob/1268008a2dbf7adb23b33672825ab3c1d9b71afe/docs/migration/2026-12-14-authority-transition.md) approved on December 14, 2026. The pinned document records the reviewed proposal; the owner subsequently approved its first sixteen dispositions. Local requirements, explicit exceptions, existing release engines and actual verification/authorization gates retain precedence. Do not introduce or change commit parsers, release automation or publication behavior merely to adopt reference guidance. If shared guidance is unavailable, follow the local essentials and report material gaps. Reference reading is familiarization, not proof of native activation or improved agent behavior. Keep private resources within authorized access.
 
 Use javascript, typescript and code-safety for runtime/type work; use web-ui, accessibility, visual-design and interaction-design for relevant UI work.
 
