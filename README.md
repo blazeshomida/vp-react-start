@@ -464,7 +464,7 @@ Relevant docs:
 
 ## Engineering guidance
 
-[AGENTS.md](AGENTS.md) identifies local requirements and relevant [pinned Skills](https://github.com/blazeshomida/skills/tree/fd5b3a903756d6b0b769b248ded59d2a6dff287a/skills). Read pertinent source files directly; native installation is optional. Skills provides the approved shared reference policy; local requirements and execution gates remain authoritative. Preserve the generated preset, TanStack Start's compiler exception and deployment boundaries.
+[AGENTS.md](AGENTS.md) identifies local requirements and relevant [pinned Skills](https://github.com/blazeshomida/skills/tree/802f52f43f7bf1d368e34d81d58e19c1db582c41/skills). Read pertinent source files directly; native installation is optional. Skills provides the approved shared reference policy; local requirements and execution gates remain authoritative. Preserve the generated preset, TanStack Start's compiler exception and deployment boundaries.
 
 ## Toolchain compatibility
 
