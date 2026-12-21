@@ -16,7 +16,7 @@ Do not add auth, databases, route-loader/server-function demos, styled example p
 
 ## Shared engineering guidance
 
-Read relevant `skills/<name>/SKILL.md` files and pertinent references from [Skills at the reviewed revision](https://github.com/blazeshomida/skills/tree/fd5b3a903756d6b0b769b248ded59d2a6dff287a/skills). ChatGPT and Friday can read these directly through GitHub; native installation is optional. Do not read the whole catalog or add installation dependencies. If unavailable, follow the local essentials and report material gaps.
+Read relevant `skills/<name>/SKILL.md` files and pertinent references from [Skills at the reviewed revision](https://github.com/blazeshomida/skills/tree/802f52f43f7bf1d368e34d81d58e19c1db582c41/skills). ChatGPT and Friday can read these directly through GitHub; native installation is optional. Do not read the whole catalog or add installation dependencies. If unavailable, follow the local essentials and report material gaps.
 
 | Task                               | Relevant skills                                  |
 | ---------------------------------- | ------------------------------------------------ |
